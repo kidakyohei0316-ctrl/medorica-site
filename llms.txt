@@ -80,6 +80,7 @@
 ## コラム
 
 - [コラムの一覧](https://medorica.jp/column)
+- [2月22日の期限から逆算する外来データ提出加算の届出スケジュール](https://medorica.jp/column-data-teishutsu-schedule): 年度内最後の2月22日の回は、試行データが2月・3月分。12月からの準備と算定開始までを逆算します。
 - [AIの回答で診療時間・住所が違うときの直し方](https://medorica.jp/column-ai-shinryojikan): 誤りの出どころの探し方と、公式サイト・Googleビジネスプロフィール・ポータルサイトを直す順番。
 - [AIに自院のことを聞く10の質問（セルフチェック）](https://medorica.jp/column-ai-selfcheck): ログアウトした状態で院名・地域・症状・条件の4つの型の質問をし、答えのどこを見るか、誤りを見つけたときに直す場所
 - [データ提出加算の提出期限](https://medorica.jp/column-data-teishutsu): 対象（施設基準）、様式7の10・7の11の提出先と令和8年度の期限、試行データの位置づけ、2026年度改定で新設された充実管理加算を公的資料をもとに整理
