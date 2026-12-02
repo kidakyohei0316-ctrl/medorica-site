@@ -15,7 +15,7 @@
   <meta property="og:url" content="https://medorica.jp/contact">
   <meta property="og:image" content="https://medorica.jp/images/medorica_logo_A_white.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css?v=20261124b">
+  <link rel="stylesheet" href="style.css?v=20261202">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -53,11 +53,10 @@
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav">メニュー</button>
     <nav class="global-nav" id="global-nav" aria-label="メインメニュー">
       <ul>
-        <li><a href="geo">AI検索対策</a></li>
-        <li><a href="data-teishutsu">データ提出加算</a></li>
-        <li><a href="services">料金</a></li>
+        <li><a href="services">メドリカ院長室</a></li>
+        <li><a href="services#start">まずはここから</a></li>
         <li><a href="column">コラム</a></li>
-        <li><a href="about">代表者</a></li>
+        <li><a href="about">理念と代表者</a></li>
         <li><a href="faq">よくあるご質問</a></li>
         <li class="nav-cta"><a href="contact" aria-current="page">お問い合わせ</a></li>
       </ul>
@@ -71,7 +70,7 @@
       <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="./">トップ</a></li><li aria-current="page">お問い合わせ</li></ol></nav>
       <span class="label">CONTACT</span>
       <h1>お問い合わせ</h1>
-      <p>ご相談・ご質問は、下記フォーム・メール・お電話でお気軽にご連絡ください。AIでの見え方を確かめたい場合は、<a href="geo-shindan">無料の簡易診断（AIに3問）</a>のページからも申し込めます。</p>
+      <p>ご相談・ご質問は、下記フォーム・メール・お電話でお気軽にご連絡ください。どの部署から頼むか決まっていない段階でも大丈夫です。AIでの見え方を確かめたい場合は、<a href="geo-shindan">無料の簡易診断（AIに3問）</a>のページからも申し込めます。</p>
     </div>
   </section>
 
@@ -107,6 +106,9 @@
           <label for="topic">ご相談内容<span class="req">必須</span></label>
           <select id="topic" name="topic" required>
             <option value="">選択してください</option>
+            <option>メドリカ院長室（月額）について</option>
+            <option>開業の準備から相談したい</option>
+            <option>出す・備える3つの書類のお手伝い（期間限定 20,000円）</option>
             <option>無料の簡易診断（AIに3問）</option>
             <optgroup label="月額プラン">
               <option>スタンダード（モニター価格）</option>
@@ -178,11 +180,14 @@
       <div class="footer-columns">
         <p class="footer-heading">サービス</p>
         <ul>
+          <li><a href="services">メドリカ院長室</a></li>
+          <li><a href="services#kaigyo">開業の準備から</a></li>
+          <li><a href="shorui">出す・備える3つの書類</a></li>
+          <li><a href="data-teishutsu">データ提出加算の代行</a></li>
           <li><a href="geo">AI検索対策（GEO）</a></li>
           <li><a href="geo-shindan">無料の簡易診断（AIに3問）</a></li>
-          <li><a href="data-teishutsu">データ提出加算の代行</a></li>
           <li><a href="saishin">再診患者の離脱対策</a></li>
-          <li><a href="services">サービス内容と料金</a></li>
+          <li><a href="services#price">料金表</a></li>
         </ul>
       </div>
       <div class="footer-columns">
@@ -190,7 +195,7 @@
         <ul>
           <li><a href="./">トップ</a></li>
           <li><a href="column">コラム</a></li>
-          <li><a href="about">代表者プロフィール</a></li>
+          <li><a href="about">理念と代表者プロフィール</a></li>
           <li><a href="faq">よくあるご質問</a></li>
           <li><a href="contact">お問い合わせ</a></li>
         </ul>
@@ -243,6 +248,9 @@
     form.elements.campaign.value = campaign + (content ? ' / ' + content : '');
     // 各ページの「申し込む」ボタン（?menu=）から来たら、相談内容を選んだ状態にする
     var menus = {
+      inchoshitsu: 'メドリカ院長室（月額）について',
+      kaigyo: '開業の準備から相談したい',
+      shorui: '出す・備える3つの書類のお手伝い（期間限定 20,000円）',
       shindan: '無料の簡易診断（AIに3問）',
       geo: 'AI検索対策（GEO）診断（モニター価格）',
       'geo-meo': 'AI検索対策（GEO）＋Googleマップ対策（MEO） 月額',
