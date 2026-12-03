@@ -147,12 +147,65 @@
           <tr><td>◯◯区 内科</td><td><span class="na">出ない</span></td><td><span class="ok">3番目</span></td><td><span class="na">出ない</span></td></tr>
           <tr><td>◯◯区 睡眠時無呼吸</td><td><span class="na">出ない</span></td><td><span class="na">出ない</span></td><td><span class="na">出ない</span></td></tr>
         </table>
-        <figcaption>報告書では、このあとに「誤りの出どころ（どのページ・どのサイトの情報か）」と「直す順番」を続けます。</figcaption>
+        <figcaption>報告書では、このあとに「誤りの出どころ（どのページ・どのサイトの情報か）」と「直す順番」を続けます。<a href="#sample">報告書の見本を見る</a></figcaption>
       </figure>
     </div>
   </section>
 
-  <section class="section section-tint reveal">
+  <section class="section section-tint reveal" id="sample">
+    <div class="container">
+      <div class="section-head">
+        <span class="label">SAMPLE REPORT</span>
+        <h2>GEO診断の報告書の見本</h2>
+      </div>
+      <p>GEO診断の報告書は、「計測の結果」「誤りの出どころ」「直す順番」の3つで構成します。下は、架空の医院で作った見本です。実際の報告書では、院に合わせた質問と、計測した日の回答の記録を添えます。</p>
+      <figure class="diag-sample" style="margin-top:24px" aria-label="報告書の見本 1 計測の結果">
+        <p class="diag-sample-title">1. 計測の結果</p>
+        <p class="diag-sample-sub">見本内科クリニック（架空の医院）／ログアウトした状態で計測／質問は抜粋</p>
+        <div class="table-wrap">
+          <table>
+            <tr><th>質問</th><th>ChatGPT</th><th>AIによる概要</th><th>Gemini</th></tr>
+            <tr><td>院名 診療時間</td><td><span class="ng">土曜が古い</span></td><td><span class="ok">正しい</span></td><td><span class="ng">休診日が違う</span></td></tr>
+            <tr><td>院名 予約</td><td><span class="ok">正しい</span></td><td><span class="ng">電話のみと表示</span></td><td><span class="ok">正しい</span></td></tr>
+            <tr><td>◯◯区 内科</td><td><span class="na">出ない</span></td><td><span class="ok">3番目</span></td><td><span class="na">出ない</span></td></tr>
+            <tr><td>◯◯区 睡眠時無呼吸</td><td><span class="na">出ない</span></td><td><span class="na">出ない</span></td><td><span class="na">出ない</span></td></tr>
+            <tr><td>◯◯区 土曜 内科</td><td><span class="na">出ない</span></td><td><span class="ok">2番目</span></td><td><span class="na">出ない</span></td></tr>
+          </table>
+        </div>
+        <figcaption>「正しい」「誤り」「出ない」に分け、院の名前が出たときは何番目かも記録します。数字や順位は見本のための架空のものです。</figcaption>
+      </figure>
+      <figure class="diag-sample" style="margin-top:24px" aria-label="報告書の見本 2 誤りの出どころ">
+        <p class="diag-sample-title">2. 誤りの出どころ</p>
+        <p class="diag-sample-sub">回答の誤りごとに、もとになっていそうな情報をたどった結果</p>
+        <div class="table-wrap">
+          <table>
+            <tr><th>誤り</th><th>もとになっていそうな情報</th><th>見つけた場所</th></tr>
+            <tr><td>土曜の診療時間が古い</td><td>以前の診療時間のまま</td><td>病院検索サイトの掲載</td></tr>
+            <tr><td>休診日が違う</td><td>診療時間が画像だけで、文章で書かれていない</td><td>公式サイトの診療案内</td></tr>
+            <tr><td>予約が電話のみと表示</td><td>ウェブ予約の案内がない</td><td>Googleビジネスプロフィール</td></tr>
+            <tr><td>睡眠時無呼吸の外来が出ない</td><td>専門外来の説明ページがない</td><td>公式サイト</td></tr>
+          </table>
+        </div>
+        <figcaption>AIが何をもとに答えたかは外から確かめきれないため、「もとになっていそうな情報」として、引用されたサイトや掲載内容から推定します。</figcaption>
+      </figure>
+      <figure class="diag-sample" style="margin-top:24px" aria-label="報告書の見本 3 直す順番">
+        <p class="diag-sample-title">3. 直す順番</p>
+        <p class="diag-sample-sub">患者さんへの影響が大きく、院で直せるものから並べます</p>
+        <div class="table-wrap">
+          <table>
+            <tr><th>順</th><th>直すこと</th><th>直す人</th></tr>
+            <tr><td>1</td><td>公式サイトの診療時間・休診日を、画像に加えて文章でも書く</td><td>制作会社（依頼文をお作りします）</td></tr>
+            <tr><td>2</td><td>Googleビジネスプロフィールに予約方法とウェブ予約の案内を足す</td><td>院（手順と文案をお渡しします）</td></tr>
+            <tr><td>3</td><td>病院検索サイトの土曜の診療時間を更新する</td><td>院から各サイトへ更新の依頼（依頼先をまとめます）</td></tr>
+            <tr><td>4</td><td>睡眠時無呼吸の外来の説明ページを作る</td><td>制作会社（載せる内容の案をお作りします）</td></tr>
+          </table>
+        </div>
+        <figcaption>直したあとは、同じ質問・同じ条件で再計測し、変化をご報告します。AIの回答に反映される時期はお約束できません。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section reveal">
     <div class="container">
       <div class="section-head">
         <span class="label">HOW WE MEASURE</span>
@@ -168,7 +221,7 @@
     </div>
   </section>
 
-  <section class="section reveal">
+  <section class="section section-tint reveal">
     <div class="container">
       <div class="section-head">
         <span class="label">WHAT WE FIX</span>
@@ -194,7 +247,7 @@
     </div>
   </section>
 
-  <section class="section section-tint reveal" id="price">
+  <section class="section reveal" id="price">
     <div class="container">
       <div class="section-head">
         <span class="label">PRICE</span>
