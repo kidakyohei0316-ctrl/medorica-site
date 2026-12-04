@@ -110,18 +110,20 @@ p  { margin: 0 0 1em; }
 .global-nav ul {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 0;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 .global-nav a {
   display: block;
-  padding: 8px 14px;
+  padding: 8px 7px;
   color: var(--navy);
   text-decoration: none;
-  font-size: 0.95rem;
+  font-size: 0.875rem;
   font-weight: 600;
+  letter-spacing: 0;
+  white-space: nowrap;
   border-radius: 8px;
 }
 .global-nav a:hover { background: var(--tint-shu); color: var(--shu); }
@@ -129,11 +131,13 @@ p  { margin: 0 0 1em; }
 .global-nav .nav-cta a {
   background: var(--shu);
   color: #fff;
-  margin-left: 8px;
+  margin-left: 6px;
+  padding: 8px 14px;
 }
 .global-nav .nav-cta a:hover { background: var(--navy); color: #fff; }
 
-@media (max-width: 860px) {
+/* ナビは8項目あるため、1列に収まらない幅（1180px以下）ではメニューボタンにまとめる */
+@media (max-width: 1180px) {
   .nav-toggle { display: block; }
   .site-logo img { height: 40px; }
   .global-nav {
@@ -148,7 +152,7 @@ p  { margin: 0 0 1em; }
   }
   .global-nav.is-open { display: block; }
   .global-nav ul { flex-direction: column; align-items: stretch; padding: 8px 20px 16px; gap: 0; }
-  .global-nav a { padding: 12px 8px; border-bottom: 1px solid var(--line); border-radius: 0; }
+  .global-nav a { padding: 12px 8px; font-size: 0.95rem; border-bottom: 1px solid var(--line); border-radius: 0; }
   .global-nav .nav-cta a { margin: 12px 0 0; text-align: center; border-radius: 8px; border: none; }
 }
 
