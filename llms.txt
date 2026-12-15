@@ -115,6 +115,7 @@
 ## コラム
 
 - [コラムの一覧](https://medorica.jp/column)
+- [外来様式1の主病の決め方](https://medorica.jp/column-gairai-yoshiki1-shubyo): 外来様式1の主病（LSKT001）は何を見て決めるか。資料で決まっていることと院内の手順を整理します。
 - [年末年始の休診を、検索とAIに正しく出す](https://medorica.jp/column-nenmatsu-kyushin): Googleビジネスプロフィールの特別営業時間と公式サイトのお知らせを同じ日付でそろえる手順。7日以上休むときの扱いも。
 - [2月22日の期限から逆算する外来データ提出加算の届出スケジュール](https://medorica.jp/column-data-teishutsu-schedule): 年度内最後の2月22日の回は、試行データが2月・3月分。12月からの準備と算定開始までを逆算します。
 - [AIの回答で診療時間・住所が違うときの直し方](https://medorica.jp/column-ai-shinryojikan): 誤りの出どころの探し方と、公式サイト・Googleビジネスプロフィール・ポータルサイトを直す順番。
