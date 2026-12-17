@@ -15,7 +15,7 @@
   <meta property="og:url" content="https://medorica.jp/contact">
   <meta property="og:image" content="https://medorica.jp/images/medorica_logo_A_white.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css?v=20261204">
+  <link rel="stylesheet" href="style.css?v=20261217">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -48,15 +48,13 @@
 <body>
 
 <header class="site-header">
-  <div class="container">
-    <a class="site-logo" href="./"><img src="images/medorica_logo_A_transparent.png" alt="メドリカ（Medorica）｜Medical Recover" width="220" height="64"></a>
+  <div class="wrap">
+    <a class="site-logo" href="./"><img src="images/medorica_logo.png" alt="メドリカ（Medorica）" width="640" height="111"></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav">メニュー</button>
     <nav class="global-nav" id="global-nav" aria-label="メインメニュー">
       <ul>
         <li><a href="services">メドリカ院長室</a></li>
-        <li><a href="services#start">まずはここから</a></li>
-        <li><a href="geo">AI検索対策（GEO）</a></li>
-        <li><a href="data-teishutsu">データ提出加算</a></li>
+        <li><a href="services#start">4つの柱</a></li>
         <li><a href="column">コラム</a></li>
         <li><a href="about">理念と代表者</a></li>
         <li><a href="faq">よくあるご質問</a></li>
@@ -72,7 +70,7 @@
       <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="./">トップ</a></li><li aria-current="page">お問い合わせ</li></ol></nav>
       <span class="label">CONTACT</span>
       <h1>お問い合わせ</h1>
-      <p>ご相談・ご質問は、下記フォーム・メール・お電話でお気軽にご連絡ください。どの部署から頼むか決まっていない段階でも大丈夫です。AIでの見え方を確かめたい場合は、<a href="geo-shindan">無料の簡易診断（AIに3問）</a>のページからも申し込めます。</p>
+      <p>ご相談・ご質問は、下記フォーム・メール・お電話でお気軽にご連絡ください。どの部署から頼むか決まっていない段階でも大丈夫です。AIでの見え方を確かめたい場合は、<a href="geo-shindan">簡易診断（AIに3問）</a>のページからも申し込めます。</p>
     </div>
   </section>
 
@@ -81,7 +79,7 @@
       <!-- FAX・郵送DMのQR（?utm_medium=dm）から来た人にだけ表示する。合言葉・受付番号と流入元をフォームに入れる -->
       <div class="monitor-box dm-welcome" hidden>
         <span class="badge">FAX・ご案内をご覧の方へ</span>
-        <p>ご案内をお読みいただき、ありがとうございます。合言葉（受付番号）は下の欄に入っています。まずは<strong>無料の簡易診断（AIに3問）</strong>から始められます。AIに3つの質問をして、院がどう紹介されているかを簡単にお伝えします。くわしい計測と改善点の報告書が必要な場合は、AI検索対策（GEO）診断（モニター価格・先着3院・2027年3月まで 20,000円・税込）もこのフォームでお受けしています。</p>
+        <p>ご案内をお読みいただき、ありがとうございます。合言葉（受付番号）は下の欄に入っています。まずは<strong>簡易診断（AIに3問・0円）</strong>から始められます。AIに3つの質問をして、院がどう紹介されているかを簡単にお伝えします。くわしい計測と改善点の報告書が必要な場合は、AI検索対策（GEO）診断（モニター価格・先着3院・2027年3月まで 20,000円・税込）もこのフォームでお受けしています。</p>
       </div>
       <form class="form" action="https://formspree.io/f/xoejvjaz" method="POST">
         <input type="hidden" name="_subject" value="メドリカ公式サイトからのお問い合わせ">
@@ -111,7 +109,7 @@
             <option>メドリカ院長室（月額）について</option>
             <option>開業の準備から相談したい</option>
             <option>出す・備える3つの書類のお手伝い（期間限定 20,000円）</option>
-            <option>無料の簡易診断（AIに3問）</option>
+            <option>簡易診断（AIに3問）</option>
             <optgroup label="月額プラン">
               <option>スタンダード（モニター価格）</option>
               <option>スタンダード</option>
@@ -166,10 +164,10 @@
 </main>
 
 <footer class="site-footer">
-  <div class="container">
+  <div class="wrap">
     <div class="footer-inner">
       <div>
-        <img src="images/medorica_logo_A_transparent.png" alt="メドリカ（Medorica）｜Medical Recover" width="160" height="47">
+        <img src="images/medorica_logo.png" alt="メドリカ（Medorica）" width="640" height="111">
         <p>クリニック経営の実務支援</p>
       </div>
       <div class="footer-contact">
@@ -184,11 +182,12 @@
         <ul>
           <li><a href="services">メドリカ院長室</a></li>
           <li><a href="services#kaigyo">開業の準備から</a></li>
-          <li><a href="shorui">出す・備える3つの書類</a></li>
-          <li><a href="data-teishutsu">データ提出加算の代行</a></li>
-          <li><a href="geo">AI検索対策（GEO）</a></li>
-          <li><a href="geo-shindan">無料の簡易診断（AIに3問）</a></li>
+          <li><a href="data-teishutsu">外来データ提出加算</a></li>
+          <li><a href="services#pillar-manual">業務マニュアル</a></li>
           <li><a href="saishin">再診患者の離脱対策</a></li>
+          <li><a href="geo">AI検索対策（GEO）</a></li>
+          <li><a href="geo-shindan">簡易診断（AIに3問）</a></li>
+          <li><a href="shorui">出す・備える3つの書類</a></li>
           <li><a href="services#price">料金表</a></li>
         </ul>
       </div>
@@ -253,7 +252,7 @@
       inchoshitsu: 'メドリカ院長室（月額）について',
       kaigyo: '開業の準備から相談したい',
       shorui: '出す・備える3つの書類のお手伝い（期間限定 20,000円）',
-      shindan: '無料の簡易診断（AIに3問）',
+      shindan: '簡易診断（AIに3問）',
       geo: 'AI検索対策（GEO）診断（モニター価格）',
       'geo-meo': 'AI検索対策（GEO）＋Googleマップ対策（MEO） 月額',
       data: 'データ提出加算',
@@ -272,7 +271,7 @@
       var welcome = document.querySelector('.dm-welcome');
       if (welcome) welcome.hidden = false;
       var topic = form.elements.topic;
-      if (!topic.value) topic.value = '無料の簡易診断（AIに3問）';
+      if (!topic.value) topic.value = '簡易診断（AIに3問）';
     }
 
     form.addEventListener('submit', function (e) {

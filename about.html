@@ -4,18 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>理念と代表者プロフィール｜メドリカ（Medorica）クリニック経営の実務支援</title>
-  <meta name="description" content="メドリカ（Medorica）の理念「院長を、社長の仕事に戻す。」と、代表・貴田恭平のプロフィール。スタッフが楽になれば、院長が楽になる。その先に、良い医療がある。医療事務約5年、電子カルテメーカーで導入支援・ネットワークSE約7年。">
+  <meta name="description" content="メドリカ（Medorica）の理念「院長が、診療に集中できる毎日を。」と、代表・貴田恭平のプロフィール。スタッフが楽になれば、院長が楽になる。その先に、良い医療がある。医療事務約5年、電子カルテメーカーで導入支援・ネットワークSE約7年。">
   <link rel="canonical" href="https://medorica.jp/about">
   <link rel="icon" type="image/png" href="images/medorica_icon.png">
   <link rel="apple-touch-icon" href="images/medorica_icon.png">
   <meta property="og:type" content="profile">
   <meta property="og:site_name" content="メドリカ（Medorica）">
   <meta property="og:title" content="理念と代表者プロフィール｜メドリカ（Medorica）">
-  <meta property="og:description" content="院長を、社長の仕事に戻す。メドリカの理念と、電子カルテメーカー出身の代表・貴田恭平のプロフィール。">
+  <meta property="og:description" content="院長が、診療に集中できる毎日を。メドリカの理念と、電子カルテメーカー出身の代表・貴田恭平のプロフィール。">
   <meta property="og:url" content="https://medorica.jp/about">
   <meta property="og:image" content="https://medorica.jp/images/medorica_logo_A_white.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="stylesheet" href="style.css?v=20261204">
+  <link rel="stylesheet" href="style.css?v=20261217">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -65,18 +65,20 @@
     gtag('config', 'G-FJRQ71ZQBY');
   </script>
 </head>
-<body class="has-sticky-cta">
+<body class="v7 has-sticky-cta">
+<script>
+  // 動きを減らす設定でない人だけ、最初から「動く前」の見た目にする（ちらつき防止）
+  if (window.matchMedia && !matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) document.documentElement.classList.add('mo');
+</script>
 
 <header class="site-header">
-  <div class="container">
-    <a class="site-logo" href="./"><img src="images/medorica_logo_A_transparent.png" alt="メドリカ（Medorica）｜Medical Recover" width="220" height="64"></a>
+  <div class="wrap">
+    <a class="site-logo" href="./"><img src="images/medorica_logo.png" alt="メドリカ（Medorica）" width="640" height="111"></a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="global-nav">メニュー</button>
     <nav class="global-nav" id="global-nav" aria-label="メインメニュー">
       <ul>
         <li><a href="services">メドリカ院長室</a></li>
-        <li><a href="services#start">まずはここから</a></li>
-        <li><a href="geo">AI検索対策（GEO）</a></li>
-        <li><a href="data-teishutsu">データ提出加算</a></li>
+        <li><a href="services#start">4つの柱</a></li>
         <li><a href="column">コラム</a></li>
         <li><a href="about" aria-current="page">理念と代表者</a></li>
         <li><a href="faq">よくあるご質問</a></li>
@@ -88,176 +90,166 @@
 
 <main>
   <section class="page-hero">
-    <div class="container">
-      <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="./">トップ</a></li><li aria-current="page">理念と代表者プロフィール</li></ol></nav>
-      <span class="label">PHILOSOPHY &amp; PROFILE</span>
-      <h1>院長を、<span class="phrase">社長の仕事に戻す。</span></h1>
-      <p>メドリカの理念と、代表者のプロフィールです。</p>
+    <div class="wrap">
+      <div>
+        <nav class="breadcrumb" aria-label="パンくずリスト"><ol><li><a href="./">トップ</a></li><li aria-current="page">理念と代表者プロフィール</li></ol></nav>
+        <h1 class="about-title"><span class="phrase">院長が、</span><span class="phrase"><span class="mark">診療に集中できる</span>毎日を。</span></h1>
+        <p class="intro">メドリカ（Medorica）が掲げる言葉です。院長先生の本業は、診療です。診療以外の仕事を院の外の部署として引き受け、院長先生が診療に集中できる毎日をつくります。このページでは、その理念と代表者のプロフィールをご紹介します。</p>
+      </div>
+      <nav class="sheet toc" aria-label="このページの目次">
+        <ol>
+          <li><a href="#rinen"><span class="n">01</span><span>理念</span></a></li>
+          <li><a href="#kangaekata"><span class="n">02</span><span>守る順番と、ご一緒したい先生</span></a></li>
+          <li class="is-key"><a href="#profile"><span class="n">03</span><span>代表者プロフィール</span></a></li>
+          <li><a href="#career"><span class="n">04</span><span>経歴と、これまでにしてきたこと</span></a></li>
+          <li><a href="#policy"><span class="n">05</span><span>大切にしていること</span></a></li>
+          <li><a href="#facts"><span class="n">06</span><span>メドリカについて</span></a></li>
+        </ol>
+      </nav>
     </div>
   </section>
 
-  <section class="section reveal" id="rinen">
-    <div class="container">
-      <div class="section-head">
-        <span class="label">PHILOSOPHY</span>
-        <h2>理念</h2>
-      </div>
-      <p class="creed"><span class="phrase">スタッフが楽になれば、</span><span class="phrase">院長が楽になる。</span><span class="phrase">その先に、</span><span class="phrase">良い医療がある。</span></p>
-      <div class="profile" style="margin-top:32px">
-        <p>院長先生の本業は、診療と、院のかじ取り（社長の仕事）です。ところが、会社なら部署が受け持つ仕事――届出、IT、算定、データ、広報、スタッフの声を聞くこと――まで、院長先生がおひとりで抱えています。</p>
-        <p>メドリカは、その部署を院の外に置きます。まずスタッフの困りごとを減らし、院長先生が判断だけすればよい形にしてお渡しします。</p>
-        <p>スタッフと院長先生に余裕が生まれれば、患者さんへの医療も良くなります。私たちが患者さんを直接幸せにすることはできません。けれど、その土台はつくれると考えています。</p>
-      </div>
-      <div class="grid" style="margin-top:40px">
-        <div class="card">
-          <span class="num">01</span>
-          <h3>守る順番</h3>
-          <p>①スタッフ、②院長先生。その先に患者さん。院長先生より先にスタッフを置くのが、メドリカの考え方です。</p>
+  <section class="sec" id="rinen">
+    <div class="wrap sec-grid">
+      <header class="sec-index"><span class="sec-no">01</span><span class="sec-name">理念</span></header>
+      <div class="sec-body">
+        <h2>スタッフが楽になれば、院長が楽になる。</h2>
+        <div class="prose">
+          <p>院長先生の本業は、診療です。ところが、点数改定の読み込みと届出、行政へ出す書類、電子カルテや機器の不具合と業者とのやり取り、口コミや院の見え方、積み上がる郵送物、スタッフの声――会社なら部署が受け持つ仕事まで、院長先生がおひとりで抱えています。忙しさのせいで、出すべき書類が後回しになったり、診療に集中しにくくなったりすることもあります。</p>
+          <p>メドリカは、その部署を院の外に置きます。まずスタッフの困りごとを減らし、院長先生には判断が要ることだけを、判断しやすい形にしてお渡しします。</p>
+          <p>スタッフに余裕が生まれ、院長先生が診療に集中できれば、患者さんへの医療も良くなります。私たちが患者さんを直接幸せにすることはできません。けれど、その土台はつくれると考えています。</p>
         </div>
-        <div class="card">
-          <span class="num">02</span>
-          <h3>いちばんご一緒したい先生</h3>
-          <p>開業したばかりの先生と、これから院を大きくしていきたい先生です。開業はゴールではなくスタート。開業の準備から関わり、開業後も月額で、院が育っていくところをご一緒します。</p>
-        </div>
-        <div class="card">
-          <span class="num">03</span>
-          <h3>名前に込めたこと</h3>
-          <p>「Medorica（メドリカ）」は Medical Recover に由来します。院長先生とスタッフが、本来の仕事と余裕を取り戻せるように、という想いを込めています。</p>
-        </div>
+        <ol class="order-row">
+          <li><span class="who">①スタッフ</span><p>困りごとを、先に減らします。</p></li>
+          <li><span class="who">②院長先生</span><p>診療に集中できるよう、判断だけすればよい形でお渡しします。</p></li>
+          <li class="is-goal"><span class="who">患者さんへ</span><p>余裕のある院で、より良い医療を。</p></li>
+        </ol>
+        <p style="margin-top:28px"><a class="text-link" href="services">理念を形にした「メドリカ院長室」を見る →</a></p>
       </div>
-      <p style="margin-top:24px"><a class="text-link" href="services">理念を形にした「メドリカ院長室」を見る →</a></p>
     </div>
   </section>
 
-  <section class="section section-tint reveal" id="profile">
-    <div class="container">
-      <div class="section-head">
-        <span class="label">PROFILE</span>
+  <section class="sec sec-sheet" id="kangaekata">
+    <div class="wrap sec-grid">
+      <header class="sec-index"><span class="sec-no">02</span><span class="sec-name">考え方</span></header>
+      <div class="sec-body">
+        <h2>守る順番と、ご一緒したい先生</h2>
+        <div class="dept-ledger">
+          <article class="dept">
+            <h3>守る順番</h3>
+            <p>①スタッフ、②院長先生。その先に患者さん。院長先生より先にスタッフを置くのが、メドリカの考え方です。スタッフが楽になれば、院長先生の手元に来る仕事も減ります。</p>
+          </article>
+          <article class="dept">
+            <h3>いちばんご一緒したい先生</h3>
+            <p>開業したばかりの先生と、これから院を大きくしていきたい先生です。開業はゴールではなくスタート。開業の準備から関わり、開業後も月額で、院が育っていくところをご一緒します。</p>
+          </article>
+          <article class="dept">
+            <h3>名前に込めたこと</h3>
+            <p>「Medorica（メドリカ）」は Medical Recover に由来します。院長先生は診療に、スタッフは本来の仕事に。それぞれが余裕を取り戻せるように、という想いを込めています。</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="profile">
+    <div class="wrap sec-grid">
+      <header class="sec-index"><span class="sec-no">03</span><span class="sec-name">代表者</span></header>
+      <div class="sec-body">
         <h2>代表者プロフィール</h2>
-      </div>
-      <div class="profile">
-        <p class="name">貴田 恭平<span class="kana">きだ きょうへい</span></p>
-        <p class="role">メドリカ（Medorica）代表／電子カルテメーカー出身</p>
-        <p>医療事務として約5年、電子カルテメーカーで導入支援・ネットワークSEとして約7年勤務しました。受付・会計からレセプト請求、電子カルテやネットワークの導入・運用まで、クリニックの事務を現場と仕組みの両面から見てきました。</p>
-        <p>院の内側と外側の両方から多くのクリニックを見てきて、本来は社長の立場にある院長先生が、現場の仕事や業者の対応、山のような郵送物、スタッフの間のことまで1人で引き受けている姿に、何度も出会いました。その部署を院の外で引き受けたいと考え、メドリカを立ち上げました。</p>
+        <!-- 写真を入れるときは、この .profile の先頭に <img class="profile-photo" src="images/kida.jpg" alt="代表 貴田 恭平" width="560" height="700"> を足し、CSS の .profile を3列にする（構成案_v3 の 5章） -->
+        <div class="profile">
+          <div class="profile-id">
+            <p class="profile-role">メドリカ（Medorica）代表</p>
+            <p class="profile-name">貴田 恭平</p>
+            <p class="profile-kana">きだ きょうへい／電子カルテメーカー出身</p>
+          </div>
+          <div class="profile-msg prose">
+            <p>医療事務として約5年、電子カルテメーカーで導入支援・ネットワークSEとして約7年勤務しました。受付・会計からレセプト請求、電子カルテやネットワークの導入・運用まで、クリニックの事務を現場と仕組みの両面から見てきました。</p>
+            <p>院の内側と外側の両方から多くのクリニックを見てきて、本当は診療に集中したい院長先生が、現場の仕事や業者の対応、山のような郵送物、スタッフの間のことまでおひとりで引き受けている姿に、何度も出会いました。その部署を院の外で引き受け、院長先生が診療に集中できる毎日をつくりたいと考え、メドリカを立ち上げました。</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section section-compact reveal" id="facts">
-    <div class="container">
-      <div class="section-head">
-        <span class="label">FACTS</span>
-        <h2 class="h2-sm">メドリカ（Medorica）について</h2>
-      </div>
-      <table class="table">
-        <tr><th>屋号</th><td>メドリカ（Medorica）　読み：めどりか</td></tr>
-        <tr><th>名前の由来</th><td>Medical Recover</td></tr>
-        <tr><th>事業の内容</th><td>診療所・クリニック向けの経営の実務支援。月額の「メドリカ院長室」（診療以外の仕事を院の外の部署で引き受ける）、出す・備える3つの書類のお手伝い、データ提出加算の代行、AI検索対策（GEO）ほか</td></tr>
-        <tr><th>ご注意</th><td>メドリカは医療機関（クリニック）ではなく、診療は行っていません。名前の似た医療機関や企業とは関係ありません。</td></tr>
-        <tr><th>代表者</th><td>貴田 恭平（きだ きょうへい）</td></tr>
-        <tr><th>公式サイト</th><td>https://medorica.jp/</td></tr>
-        <tr><th>連絡先</th><td><a href="mailto:info@medorica.jp">info@medorica.jp</a>／電話 <a href="tel:08038671544">080-3867-1544</a>（平日 14:00〜16:00・19:00〜20:00）／FAX 06-7655-9350</td></tr>
-      </table>
-    </div>
-  </section>
-
-  <section class="section reveal">
-    <div class="container">
-      <div class="section-head">
-        <span class="label">CAREER</span>
+  <section class="sec sec-sheet" id="career">
+    <div class="wrap sec-grid">
+      <header class="sec-index"><span class="sec-no">04</span><span class="sec-name">経歴</span></header>
+      <div class="sec-body">
         <h2>経歴</h2>
-      </div>
-      <table class="table">
-        <tr><th>2014年〜</th><td>医療事務（受付・会計・レセプト請求）　約5年</td></tr>
-        <tr><th>2019年〜</th><td>電子カルテメーカーにて導入支援・ネットワークSE　約7年</td></tr>
-        <tr><th>2026年</th><td>メドリカ（Medorica）として、クリニック経営の実務支援を開始</td></tr>
-        <tr><th>2026年12月</th><td>診療以外の仕事を院の外の部署で引き受ける、月額の「メドリカ院長室」を開始</td></tr>
-      </table>
-    </div>
-  </section>
+        <table class="info-table">
+          <tr><th scope="row">2014年〜</th><td>医療事務（受付・会計・レセプト請求）　約5年</td></tr>
+          <tr><th scope="row">2019年〜</th><td>電子カルテメーカーにて導入支援・ネットワークSE　約7年</td></tr>
+          <tr><th scope="row">2026年</th><td>メドリカ（Medorica）として、クリニック経営の実務支援を開始</td></tr>
+          <tr><th scope="row">2026年12月</th><td>診療以外の仕事を院の外の部署で引き受ける、月額の「メドリカ院長室」を開始</td></tr>
+        </table>
 
-  <section class="section section-tint reveal">
-    <div class="container">
-      <div class="section-head">
-        <span class="label">ACHIEVEMENTS</span>
-        <h2>実績</h2>
-      </div>
-      <div class="grid">
-        <div class="card">
-          <span class="num">01</span>
-          <h3>医療IT導入の実績</h3>
-          <p>電子カルテ導入支援 150院以上（うち新規開業50件以上、他社からの乗り換え100件以上）。ネットワーク保守・障害対応 100件以上。</p>
-        </div>
-        <div class="card">
-          <span class="num">02</span>
-          <h3>査定・返戻を減らす</h3>
-          <p>約2年分・800件超の査定・返戻を分析し「防げた減点」を特定しました。その約7割が傷病名の入力漏れと分かり、再発防止の仕組みに反映しました。</p>
-        </div>
-        <div class="card">
-          <span class="num">03</span>
-          <h3>算定ミスを入力時点で防ぐ</h3>
-          <p>算定できない組み合わせや算定の取り残しを、電子カルテ入力時に警告する仕組みを自作し、運用しました。</p>
-        </div>
-        <div class="card">
-          <span class="num">04</span>
-          <h3>加算の取得を手続きまで支援</h3>
-          <p>外来データ提出加算の試行データ（対象約680名分）作成を自動化し、エラーゼロで提出・合格しました。同じ手順を他院（内科・別レセコン環境）にも展開し、提出まで支援しています。</p>
-        </div>
-        <div class="card">
-          <span class="num">05</span>
-          <h3>現場に合わせた仕組みづくり</h3>
-          <p>受付・会計マニュアル、シフト作成、在庫管理、経営ダッシュボードなどを、現場に合わせて自作・導入してきました。</p>
-        </div>
+        <h3 class="sub-h">これまでにしてきたこと</h3>
+        <ul class="deeds">
+          <li><h4>電子カルテの導入とネットワーク</h4><p>電子カルテ導入支援 150院以上（うち新規開業50件以上、他社からの乗り換え100件以上）。ネットワーク保守・障害対応 100件以上。</p></li>
+          <li><h4>査定・返戻を減らす</h4><p>約2年分・800件超の査定・返戻を分析し「防げた減点」を特定しました。その約7割が傷病名の入力漏れと分かり、再発防止の仕組みに反映しました。</p></li>
+          <li><h4>算定ミスを入力時点で防ぐ</h4><p>算定できない組み合わせや算定の取り残しを、電子カルテ入力時に警告する仕組みを自作し、運用しました。</p></li>
+          <li><h4>加算の取得を手続きまで</h4><p>外来データ提出加算の試行データ（対象約680名分）作成を自動化し、エラーゼロで提出・合格しました。同じ手順を他院（内科・別レセコン環境）にも展開し、提出まで支援しています。</p></li>
+          <li><h4>現場に合わせた仕組みづくり</h4><p>受付・会計マニュアル、シフト作成、在庫管理、経営ダッシュボードなどを、現場に合わせて自作・導入してきました。</p></li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section class="section reveal">
-    <div class="container">
-      <div class="section-head">
-        <span class="label">POLICY</span>
+  <section class="sec" id="policy">
+    <div class="wrap sec-grid">
+      <header class="sec-index"><span class="sec-no">05</span><span class="sec-name">大切なこと</span></header>
+      <div class="sec-body">
         <h2>大切にしていること</h2>
-      </div>
-      <div class="grid">
-        <div class="card">
-          <h3>スタッフを先に</h3>
-          <p>院長先生のお困りごとも、まずスタッフの手間を減らす形から考えます。</p>
-        </div>
-        <div class="card">
-          <h3>判断だけすればよい形で</h3>
-          <p>調べる・まとめる・業者とやり取りするところまでを引き受け、院長先生には選ぶところだけをお渡しします。</p>
-        </div>
-        <div class="card">
-          <h3>現場に合わせる</h3>
-          <p>理想論ではなく、そのクリニックのスタッフ・設備・患者層で回る形を一緒に探します。</p>
-        </div>
-        <div class="card">
-          <h3>院内に残る仕組みに</h3>
-          <p>代行して終わりではなく、マニュアルや手順として院内に残るよう意識します。</p>
-        </div>
-        <div class="card">
-          <h3>できないことは先に言う</h3>
-          <p>人間関係の調整・採用の代行・経理と税・機器の販売はお受けしていません。できることとできないことを、最初にはっきりお伝えします。</p>
-        </div>
+        <ul class="deeds">
+          <li><h4>スタッフを先に</h4><p>院長先生のお困りごとも、まずスタッフの手間を減らす形から考えます。</p></li>
+          <li><h4>判断だけすればよい形で</h4><p>調べる・まとめる・業者とやり取りするところまでを引き受け、院長先生には選ぶところだけをお渡しします。</p></li>
+          <li><h4>現場に合わせる</h4><p>理想論ではなく、そのクリニックのスタッフ・設備・患者層で回る形を一緒に探します。</p></li>
+          <li><h4>院内に残る仕組みに</h4><p>代行して終わりではなく、マニュアルや手順として院内に残るよう意識します。</p></li>
+          <li><h4>できないことは先に言う</h4><p>人間関係の調整・採用の代行・経理と税・機器の販売はお受けしていません。できることとできないことを、最初にはっきりお伝えします。</p></li>
+        </ul>
       </div>
     </div>
   </section>
 
-  <section class="cta-band reveal">
-    <div class="container">
-      <span class="label">CONTACT</span>
-      <h2>まずはお話を聞かせてください</h2>
-      <a class="btn btn-primary" href="contact?menu=inchoshitsu">お問い合わせはこちら</a>
+  <section class="sec sec-sheet" id="facts">
+    <div class="wrap sec-grid">
+      <header class="sec-index"><span class="sec-no">06</span><span class="sec-name">メドリカについて</span></header>
+      <div class="sec-body">
+        <h2>メドリカ（Medorica）について</h2>
+        <table class="info-table">
+          <tr><th scope="row">屋号</th><td>メドリカ（Medorica）　読み：めどりか</td></tr>
+          <tr><th scope="row">名前の由来</th><td>Medical Recover</td></tr>
+          <tr><th scope="row">掲げる言葉</th><td>院長が、診療に集中できる毎日を。</td></tr>
+          <tr><th scope="row">事業の内容</th><td>診療所・クリニック向けの経営の実務支援。月額の「メドリカ院長室」（診療以外の仕事を院の外の部署で引き受ける）と、4つの柱（外来データ提出加算・業務マニュアル・再診患者の離脱対策・AI検索対策（GEO））、出す・備える3つの書類のお手伝いほか</td></tr>
+          <tr><th scope="row">ご注意</th><td>メドリカは医療機関（クリニック）ではなく、診療は行っていません。名前の似た医療機関や企業とは関係ありません。</td></tr>
+          <tr><th scope="row">代表者</th><td>貴田 恭平（きだ きょうへい）</td></tr>
+          <tr><th scope="row">公式サイト</th><td>https://medorica.jp/</td></tr>
+          <tr><th scope="row">連絡先</th><td><a href="mailto:info@medorica.jp">info@medorica.jp</a>／電話 <a href="tel:08038671544">080-3867-1544</a>（平日 14:00〜16:00・19:00〜20:00）／FAX 06-7655-9350</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <div>
+        <h2>まずはお話を聞かせてください</h2>
+        <p>どの部署から頼むか決まっていない段階でも大丈夫です。</p>
+      </div>
+      <div class="actions">
+        <a class="btn btn-primary" href="contact?menu=inchoshitsu">お問い合わせはこちら</a>
+      </div>
     </div>
   </section>
 </main>
 
 <footer class="site-footer">
-  <div class="container">
+  <div class="wrap">
     <div class="footer-inner">
       <div>
-        <img src="images/medorica_logo_A_transparent.png" alt="メドリカ（Medorica）｜Medical Recover" width="160" height="47">
+        <img src="images/medorica_logo.png" alt="メドリカ（Medorica）" width="640" height="111">
         <p>クリニック経営の実務支援</p>
       </div>
       <div class="footer-contact">
@@ -272,11 +264,12 @@
         <ul>
           <li><a href="services">メドリカ院長室</a></li>
           <li><a href="services#kaigyo">開業の準備から</a></li>
-          <li><a href="shorui">出す・備える3つの書類</a></li>
-          <li><a href="data-teishutsu">データ提出加算の代行</a></li>
-          <li><a href="geo">AI検索対策（GEO）</a></li>
-          <li><a href="geo-shindan">無料の簡易診断（AIに3問）</a></li>
+          <li><a href="data-teishutsu">外来データ提出加算</a></li>
+          <li><a href="services#pillar-manual">業務マニュアル</a></li>
           <li><a href="saishin">再診患者の離脱対策</a></li>
+          <li><a href="geo">AI検索対策（GEO）</a></li>
+          <li><a href="geo-shindan">簡易診断（AIに3問）</a></li>
+          <li><a href="shorui">出す・備える3つの書類</a></li>
           <li><a href="services#price">料金表</a></li>
         </ul>
       </div>
@@ -305,20 +298,6 @@
       var open = nav.classList.toggle('is-open');
       btn.setAttribute('aria-expanded', open ? 'true' : 'false');
     });
-
-    // スクロールで表示されたセクションにクラスを付けるだけ（文字は差し込まない）
-    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (reduce || !('IntersectionObserver' in window)) return;
-    document.documentElement.classList.add('js-reveal');
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { rootMargin: '0px 0px -40px 0px', threshold: 0.05 });
-    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
   })();
 </script>
 <script>
@@ -334,6 +313,16 @@
       sticky.classList.toggle('is-hidden', visible.size > 0);
     });
     targets.forEach(function (t) { io.observe(t); });
+  })();
+</script>
+<script>
+  // 動き（1つだけ）：トップ 01 の6行がスクロールで現れる。html.mo が付いているときだけ
+  (function () {
+    if (!document.documentElement.classList.contains('mo')) return;
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal-list').forEach(function (el) { io.observe(el); });
   })();
 </script>
 </body>
